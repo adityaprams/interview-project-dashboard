@@ -1,11 +1,12 @@
-import "./App.css";
-import { Button } from "./components/ui/button";
+import { Route, Routes } from "react-router-dom";
+import DashboardPage from "./pages/DashboardPage";
 
 function App() {
   return (
     <>
-      <h1 className="text-3xl text-red-500">Hello World</h1>
-      <Button>Click</Button>
+      <Routes>
+        <Route path="/" element={<DashboardPage />} />
+      </Routes>
     </>
   );
 }
